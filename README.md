@@ -37,8 +37,8 @@ Sigue estos pasos para levantar el entorno de desarrollo:
 
 2. **Instalar las dependencias:**
    ```bash
-  npm install
+      npm install
 
 3. **Ejecutar el servidor de desarrollo:**
    ```bash
-  npm run dev
+      npm run dev
